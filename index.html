@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="styl.css">
+   <title>bookin app</title>
+</head>
+<body>
+    <form action="">
+      <h1>
+       book your trip here
+       
+      </h1>
+      <nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cairo.html">Cairo</a></li>
+        <li><a href="alex.html">Alexandria</a></li>
+        <li><a href="luxor.html">Luxor</a></li>
+    </ul>
+</nav>
+      <video autoplay loop controls id="bg-video" ><source src="WhatsApp Video 2026-05-31 at 6.37.32 PM.mp4" type=" Video/mp4"> </video>
+      <p id="dicraption"> plz fill your information </p>
+        <label for="Name">
+            name
+            <input type="text" id="name " placeholder="Name" required>
+        </label>
+         <label for="email">
+            email
+            <input type="email" id="email " placeholder="email" required >
+        </label>
+        <label for="number">
+            enter your number 
+            <input type="number" id="number " placeholder="number" required  min="1000000"
+            max="100000000000000000">
+           
+            
+
+        </label>
+        <select name="citys" id="citys">
+      <option value="cairo">
+        cairo
+
+      </option> <option value="ALX">
+        ALX
+
+      </option>
+
+
+
+
+
+        </select>
+        <label for="gender">Gender </label>
+
+            <input type="radio" id = "male" name="gender" value = "male">
+            <label class="inline-input" id="male" >Male </label>
+
+             ~
+            <input type="radio" id = "female" name="gender" value = "female">
+            <label class="inline-input" id="female" >Female </label>
+        </label>
+        <input type="submit">
+    </form>
+
+</body>
+</html>
